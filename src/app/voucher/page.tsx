@@ -28,7 +28,7 @@ export default function VoucherPage() {
 
     async function fetchVouchers() {
       try {
-        const response = await fetch('/api/vouchers');
+        const response = await fetch('/shop/api/vouchers');
         const data = await response.json();
         
         if (data.success) {

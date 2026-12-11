@@ -23,7 +23,7 @@ export default function AdminLoginPage() {
       const idToken = await userCredential.user.getIdToken();
 
       // Verify with backend
-      const response = await fetch('/api/admin/auth', {
+      const response = await fetch('/shop/api/admin/auth', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ idToken }),
@@ -129,7 +129,7 @@ export default function AdminLoginPage() {
 
         {/* Back link */}
         <p className="text-center mt-6">
-          <a href="/" className="text-white/60 hover:text-white transition-colors text-sm">
+          <a href="/shop" className="text-white/60 hover:text-white transition-colors text-sm">
             ← Quay về trang chủ
           </a>
         </p>

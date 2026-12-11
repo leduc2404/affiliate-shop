@@ -71,7 +71,7 @@ export default function ProductSection({ products, loading }: ProductSectionProp
     
     setAiSearching(true);
     try {
-      const response = await fetch('/api/ai-search', {
+      const response = await fetch('/shop/api/ai-search', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ query }),

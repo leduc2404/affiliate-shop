@@ -22,7 +22,7 @@ export default function ShareModal({ product, isOpen, onClose }: ShareModalProps
   if (!product) return null;
 
   const shareUrl = typeof window !== 'undefined' 
-    ? `${window.location.origin}/products?id=${product.product_id}` 
+    ? `${window.location.origin}/shop/products?id=${product.product_id}` 
     : '';
   
   const shareText = `🛒 ${product.title}\n💰 Giá: ${parsePrice(product.price_low).toLocaleString('vi-VN')}đ\n👉 Xem ngay: ${shareUrl}`;

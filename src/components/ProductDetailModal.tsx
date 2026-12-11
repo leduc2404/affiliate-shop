@@ -46,7 +46,7 @@ export default function ProductDetailModal({ product, isOpen, onClose, onAskAI }
   const inCart = isInCart(product.product_id);
 
   const shareUrl = typeof window !== 'undefined' 
-    ? `${window.location.origin}/products?id=${product.product_id}` 
+    ? `${window.location.origin}/shop/products?id=${product.product_id}` 
     : '';
 
   const handleCopy = async () => {

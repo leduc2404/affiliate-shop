@@ -241,7 +241,7 @@ export default function TetDecorations() {
       <style jsx global>{`
         @font-face {
           font-family: 'CauDoi';
-          src: url('/fonts/FontCauDoi.ttf') format('truetype');
+          src: url('/shop/fonts/FontCauDoi.ttf') format('truetype');
           font-weight: normal;
           font-style: normal;
           font-display: swap;

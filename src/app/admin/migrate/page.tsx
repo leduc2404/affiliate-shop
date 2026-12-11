@@ -65,7 +65,7 @@ export default function MigratePage() {
     setLoading(true);
     setError('');
     try {
-      const response = await fetch('/api/admin/migrate');
+      const response = await fetch('/shop/api/admin/migrate');
       const data = await response.json();
       if (data.success) {
         setStatus(data);
@@ -84,7 +84,7 @@ export default function MigratePage() {
     setError('');
     setResult(null);
     try {
-      const response = await fetch('/api/admin/migrate', {
+      const response = await fetch('/shop/api/admin/migrate', {
         method: 'POST',
       });
       const data = await response.json();

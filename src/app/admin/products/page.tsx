@@ -36,7 +36,7 @@ export default function AdminProductsPage() {
 
   const fetchProducts = async () => {
     try {
-      const response = await fetch('/api/admin/products');
+      const response = await fetch('/shop/api/admin/products');
       const data = await response.json();
       if (data.success) {
         setProducts(data.products);
@@ -50,7 +50,7 @@ export default function AdminProductsPage() {
 
   const fetchCategories = async () => {
     try {
-      const response = await fetch('/api/admin/categories');
+      const response = await fetch('/shop/api/admin/categories');
       const data = await response.json();
       if (data.success) {
         setCategories(data.categories.map((c: any) => c.name));
@@ -65,7 +65,7 @@ export default function AdminProductsPage() {
     
     setDeleting(productId);
     try {
-      const response = await fetch(`/api/admin/products?id=${productId}`, {
+      const response = await fetch(`/shop/api/admin/products?id=${productId}`, {
         method: 'DELETE',
       });
       const data = await response.json();

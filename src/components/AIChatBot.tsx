@@ -109,7 +109,7 @@ export default function AIChatBot() {
     if (products.length > 0) return; // Already fetched
     setLoadingProducts(true);
     try {
-      const response = await fetch('/api/products');
+      const response = await fetch('/shop/api/products');
       const data = await response.json();
       if (data.products) {
         setProducts(data.products);
@@ -158,7 +158,7 @@ ${content || 'Tư vấn giúp tôi về sản phẩm này'}`;
           : msg.content
       }));
 
-      const response = await fetch('/api/chat', {
+      const response = await fetch('/shop/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ messages: apiMessages }),

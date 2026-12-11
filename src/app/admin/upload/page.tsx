@@ -80,7 +80,7 @@ export default function UploadPage() {
 
       // Validate with backend
       setValidating(true);
-      const response = await fetch('/api/admin/upload', {
+      const response = await fetch('/shop/api/admin/upload', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data),
@@ -112,7 +112,7 @@ export default function UploadPage() {
     setError('');
 
     try {
-      const response = await fetch('/api/admin/upload', {
+      const response = await fetch('/shop/api/admin/upload', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(fileContent),

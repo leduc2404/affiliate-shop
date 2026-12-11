@@ -45,7 +45,7 @@ export default function AdminDashboard() {
 
   const fetchDashboardData = async () => {
     try {
-      const response = await fetch('/api/admin/categories');
+      const response = await fetch('/shop/api/admin/categories');
       const result = await response.json();
       
       if (result.success) {
